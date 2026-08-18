@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Protocol 75</title>
+<meta name="description" content="What Protocol 75 collects, what it doesn't, and where it goes.">
+<meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="/protocol75/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">Protocol 75</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated 18 August 2026</p>
+  </header>
+
+  <div class="prose">
+
+    <p>Protocol 75 is made by Jeremy Butler. Almost nothing in it leaves your device, and the parts that do are listed here in full.</p>
+
+    <h2>What stays on your device</h2>
+    <p>Your challenges, attempts, daily logs and task entries are stored on your device and mirrored to <strong>your own private iCloud database</strong> through Apple's CloudKit. That is your iCloud account, not a server belonging to this app — it cannot be read by me, and it is not collected.</p>
+    <p>Your preferences — water units, reminder settings, accent color, and the display name and avatar color you use in a Pact — are stored the same way. The display name and avatar color also sync between your own devices so they follow you.</p>
+
+    <h2>What a Pact publishes</h2>
+    <p>Pacts are optional. If you create or join one, your device publishes a snapshot containing:</p>
+    <ul>
+      <li>the display name you chose (not your Apple Account name)</li>
+      <li>your avatar color</li>
+      <li>the challenge name, current day, duration, today's completed and total task counts, and your streak</li>
+      <li>your completion grid — one byte per day</li>
+      <li>your CloudKit user record name, used as a stable member id</li>
+    </ul>
+    <p>These records live in a <strong>shared CloudKit database, and are readable by anyone who knows the Pact's identifiers.</strong> Two things follow from that, and they are stated plainly rather than implied:</p>
+    <ul>
+      <li><strong>Owner approval controls who is displayed, not who can read.</strong> It decides who appears in a roster. It cannot decide who may read the records.</li>
+      <li><strong>Removal is not enforced by a server.</strong> Apps honor it, but a removed member's device keeps whatever it had already fetched.</li>
+    </ul>
+    <p>What keeps a Pact from being stumbled into is the invite code: ten characters, chosen at that length deliberately. That is sound against guessing. It is not an access control, and you deserve to know the difference before you share progress with anyone.</p>
+    <p>Nothing about your tasks is published — no task names, no notes, no photos.</p>
+
+    <h2>What the subscription sends</h2>
+    <p>The subscription is sold through <strong>RevenueCat</strong>, the only third-party service in the app. What leaves your device:</p>
+    <ul>
+      <li><strong>The purchase itself</strong> — App Store transactions and the entitlement they produce, so a subscription bought once is recognized on all of your devices.</li>
+      <li><strong>An account identifier</strong> — your CloudKit user record name, used as RevenueCat's app user ID. This is the same app-scoped id a Pact snapshot already carries. It is not your Apple Account name, not a device id, and not an advertising id. It exists so that your Apple Watch recognises a subscription you bought on your phone.</li>
+      <li>RevenueCat also collects device and purchase metadata of its own, described in <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a>.</li>
+    </ul>
+    <p>Nothing about a challenge is sent. RevenueCat knows there is a subscriber; it does not know what they are doing.</p>
+    <p>If iCloud is unavailable there is no id to send and an anonymous one is used instead, which is why Restore Purchases exists on both the phone and the watch.</p>
+
+    <h2>Apple Health</h2>
+    <p>Health access is optional and off until you ask for it. If you add a step-goal task, the app reads your <strong>step count</strong> and nothing else. It is read on your device, used to tick that task, and never sent anywhere. The seven default tasks do not request Health access at all.</p>
+
+    <h2>Tracking and advertising</h2>
+    <p><strong>There is none.</strong> No ads, no analytics, no third-party trackers, no linking of your activity across other apps or websites. The app declares no tracking domains.</p>
+
+    <h2>Children</h2>
+    <p>Protocol 75 is not directed at children under 13 and does not knowingly collect information from them.</p>
+
+    <h2>Your choices</h2>
+    <p>Leaving a Pact removes your snapshot from it. Deleting the app removes its local data; data in your own iCloud database is managed through your Apple Account, in Settings under iCloud. To ask a question or request deletion of anything published to a Pact, email <a href="mailto:protocol75support@icloud.com">protocol75support@icloud.com</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the date at the top changes with it.</p>
+
+    <h2>Contact</h2>
+    <p><a href="mailto:protocol75support@icloud.com">protocol75support@icloud.com</a></p>
+
+  </div>
+
+  <p class="back"><a href="/protocol75/">← Protocol 75</a></p>
+
+  <footer>
+    <span>Protocol 75</span>
+    <span class="spacer"></span>
+    <nav>
+      <a href="/protocol75/privacy/">Privacy</a>
+      <a href="/protocol75/support/">Support</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
